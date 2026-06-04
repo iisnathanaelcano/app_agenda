@@ -1,6 +1,6 @@
-# Mi Agenda Escolar
+# Toki-Calendario
 
-Mi Agenda Escolar es una aplicación móvil de gestión y organización académica diseñada especialmente para estudiantes. Permite administrar pendientes, tareas, exámenes y proyectos de manera práctica, sencilla e intuitiva, ayudando a mejorar la productividad y el control del tiempo escolar directamente desde el dispositivo.
+Toki es una aplicación móvil de gestión y organización académica diseñada especialmente para estudiantes. Permite administrar pendientes, tareas, exámenes y proyectos de manera práctica, sencilla e intuitiva, ayudando a mejorar la productividad y el control del tiempo escolar directamente desde el dispositivo.
 
 ## Características principales
 
