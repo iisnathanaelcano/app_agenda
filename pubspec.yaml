@@ -1,0 +1,31 @@
+name: agenda_agenda
+description: "Proyecto de Agenda Académica con base de datos SQLite y notificaciones locales."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  table_calendar: ^3.1.2
+
+  flutter_local_notifications: ^17.0.0
+  timezone: ^0.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
